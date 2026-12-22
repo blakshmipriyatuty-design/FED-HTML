@@ -3,4 +3,4 @@
  https://blakshmipriyatuty-design.github.io/FED-HTML/1st_program
 
 ## 2.HTML 5 Semantic Elements
-https://blakshmipriyatuty-design.github.io/FED-HTML/2nd_program
+ https://blakshmipriyatuty-design.github.io/FED-HTML/2nd_program
